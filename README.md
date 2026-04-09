@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Automated Essay Scoring
 
 A machine learning project to automatically evaluate and score student essays using NLP techniques.
@@ -82,3 +83,7 @@ Enter essay text when prompted to get a predicted score.
     - **TF-IDF**: N-gram features.
 - **Model**: Random Forest Regressor (configurable).
 - **Evaluation**: Quadratic Weighted Kappa (QWK), RMSE, MAE.
+=======
+# Automated-Essay-Scoring
+ml project
+>>>>>>> fc777560230277604f41b1197a8356b6cef55d0a
